@@ -1,0 +1,33 @@
+digraph Net {
+Inputs [label = "Inputs", color="blue"];
+Outputs [label = "Outputs", color="red"];
+Inter [label = "Inter"];
+A2_1 [label = "X2", color="blue"];
+A3_1 [label = "T3", color="black"];
+A2_1 -> A3_1 [label="-1.000000"];
+A4_1 [label = "T4", color="black"];
+A3_1 -> A4_1 [label="-2.000000"];
+A2_1 -> A4_1 [label="7.000000"];
+A5_1 [label = "T5", color="black"];
+A4_1 -> A5_1 [label="1.000000"];
+A1_1 [label = "X1", color="blue"];
+A6_1 [label = "T6", color="black"];
+A1_1 -> A6_1 [label="1.000000"];
+A5_1 -> A6_1 [label="-2.000000"];
+A2_1 -> A6_1 [label="-16.000000"];
+A7_1 [label = "T7", color="black"];
+A2_1 -> A7_1 [label="1.000000"];
+A8_1 [label = "T8", color="black"];
+A7_1 -> A8_1 [label="-2.000000"];
+A2_1 -> A8_1 [label="-1.000000"];
+A9_1 [label = "T9", color="black"];
+A8_1 -> A9_1 [label="1.000000"];
+A10_1 [label = "T10", color="black"];
+A1_1 -> A10_1 [label="1.000000"];
+A9_1 -> A10_1 [label="-2.000000"];
+A2_1 -> A10_1 [label="-12.000000"];
+A11_1 [label = "Y11", color="red"];
+A6_1 -> A11_1 [label="1.000000"];
+A12_1 [label = "Y12", color="red"];
+A10_1 -> A12_1 [label="1.000000"];
+}

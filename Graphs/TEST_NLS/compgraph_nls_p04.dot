@@ -1,0 +1,21 @@
+digraph Net {
+Inputs [label = "Inputs", color="blue"];
+Outputs [label = "Outputs", color="red"];
+Inter [label = "Inter"];
+A1_1 [label = "X1", color="blue"];
+A3_1 [label = "T3", color="black"];
+A1_1 -> A3_1 [label="-1.200000"];
+A1_1 -> A3_1 [label="-1.200000"];
+A2_1 [label = "X2", color="blue"];
+A4_1 [label = "T4", color="black"];
+A2_1 -> A4_1 [label="1.000000"];
+A3_1 -> A4_1 [label="-1.000000"];
+A5_1 [label = "T5", color="black"];
+A4_1 -> A5_1 [label="10.000000"];
+A6_1 [label = "T6", color="black"];
+A1_1 -> A6_1 [label="-1.000000"];
+A7_1 [label = "Y7", color="red"];
+A5_1 -> A7_1 [label="1.000000"];
+A8_1 [label = "Y8", color="red"];
+A6_1 -> A8_1 [label="1.000000"];
+}
