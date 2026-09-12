@@ -9,6 +9,6 @@ Software for cross-country automatic differentiation algorithms, and integer pro
 ## Usage
  - `cd src/main/cpp`
  - `make`
- - `./ad ../../../Graphs/<graph-dir><graph.dot> -a <alg>`
+ - `./ad ../../../Graphs/<graph-dir>/<graph.dot> -a <alg>`
 
 The algorithm options and other CLI options can be found in `src/main/cpp/app/SolverConfiguration.hpp`.
